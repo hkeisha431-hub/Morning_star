@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morningstar Barbing Salon | Premium Grooming</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #121212;
+            --light: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(0,0,0,0.9);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--gold);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1500');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            color: var(--gold);
+        }
+
+        .cta-button {
+            background: var(--gold);
+            color: black;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #fff;
+            transform: scale(1.05);
+        }
+
+        .services {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1-fr));
+            gap: 20px;
+        }
+
+        .service-card {
+            background: #1e1e1e;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            text-align: center;
+        }
+
+        .service-card h3 { color: var(--gold); }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #000;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Morningstar</div>
+            <div>
+                <a href="#services" style="color:white; text-decoration:none; margin-left:20px;">Services</a>
+                <a href="#contact" style="color:white; text-decoration:none; margin-left:20px;">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Morningstar</h1>
+        <p>Expert Grooming for the Modern Gentleman.</p>
+        <a href="https://wa.me/yourphonenumber" class="cta-button">BOOK AN APPOINTMENT</a>
+    </section>
+
+    <section class="services" id="services">
+        <div class="service-card">
+            <h3>Classic Cut</h3>
+            <p>Precision fade or scissor cut tailored to your style.</p>
+            <p><strong>$30</strong></p>
+        </div>
+        <div class="service-card">
+            <h3>The Morningstar Special</h3>
+            <p>Haircut, hot towel shave, and beard conditioning.</p>
+            <p><strong>$55</strong></p>
+        </div>
+        <div class="service-card">
+            <h3>Beard Sculpting</h3>
+            <p>Line up and trim to keep your facial hair looking sharp.</p>
+            <p><strong>$20</strong></p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 Morningstar Barbing Salon | 123 Grooming Lane, City Center</p>
+        <p>Open Mon-Sat: 9 AM - 8 PM</p>
+    </footer>
+
+</body>
+</html>
